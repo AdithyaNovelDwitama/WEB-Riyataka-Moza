@@ -2,860 +2,542 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050812">
-<meta name="description" content="RIYATAKA MOZA - Gaming, Cinematic and Creator">
-<title>RIYATAKA MOZA | Official Links</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050816">
+  <title>RIYATAKA MOZA | Official Links</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-<style>
-:root {
-    --bg: #050812;
-    --blue: #00c8ff;
-    --light: #75e6ff;
-    --white: #f5faff;
-    --muted: #9aaabd;
-    --card: rgba(8, 19, 37, 0.78);
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    min-height: 100vh;
-    background: var(--bg);
-    color: var(--white);
-    font-family: 'Inter', sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow-x: hidden;
-    padding: 40px 18px;
-    isolation: isolate;
-}
-
-/* =================================
-   VIDEO BACKGROUND
-================================= */
-
-#bg-video {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: -3;
-    pointer-events: none;
-}
-
-.video-overlay {
-    position: fixed;
-    inset: 0;
-    z-index: -2;
-    pointer-events: none;
-    background:
-        linear-gradient(
-            180deg,
-            rgba(3, 8, 20, 0.65),
-            rgba(3, 8, 20, 0.82)
-        ),
-        radial-gradient(
-            circle at center,
-            rgba(0, 80, 180, 0.12),
-            rgba(0, 0, 0, 0.5)
-        );
-}
-
-/* =================================
-   PARTICLES AND GRID
-================================= */
-
-#particles {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1;
-    pointer-events: none;
-}
-
-.grid-bg {
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    opacity: 0.12;
-
-    background-image:
-        linear-gradient(
-            rgba(0, 200, 255, .15) 1px,
-            transparent 1px
-        ),
-        linear-gradient(
-            90deg,
-            rgba(0, 200, 255, .15) 1px,
-            transparent 1px
-        );
-
-    background-size: 48px 48px;
-
-    mask-image: linear-gradient(
-        to bottom,
-        black,
-        transparent 90%
-    );
-}
-
-/* =================================
-   MAIN CONTAINER
-================================= */
-
-.container {
-    position: relative;
-    z-index: 1;
-    width: 100%;
-    max-width: 440px;
-    text-align: center;
-    animation: appear 1s ease both;
-}
-
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(25px);
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
+    :root {
+      --blue: #00c8ff;
+      --blue-light: #75e7ff;
+      --dark: #050816;
+      --white: #ffffff;
     }
-}
 
-/* =================================
-   PROFILE
-================================= */
-
-.profile {
-    margin-bottom: 30px;
-}
-
-.avatar-wrap {
-    width: 145px;
-    height: 145px;
-    margin: 0 auto 26px;
-    padding: 4px;
-
-    border-radius: 50%;
-
-    background: linear-gradient(
-        135deg,
-        #00c8ff,
-        #1645ff,
-        #00f0ff
-    );
-
-    box-shadow:
-        0 0 18px rgba(0, 200, 255, .7),
-        0 0 45px rgba(0, 100, 255, .35),
-        0 0 85px rgba(0, 200, 255, .15);
-
-    animation: pulse 3s infinite ease-in-out;
-}
-
-@keyframes pulse {
-    50% {
-        box-shadow:
-            0 0 30px rgba(0, 200, 255, .95),
-            0 0 70px rgba(0, 100, 255, .5),
-            0 0 100px rgba(0, 200, 255, .2);
+    html {
+      scroll-behavior: smooth;
     }
-}
 
-.avatar {
-    width: 100%;
-    height: 100%;
-    overflow: hidden;
-    border-radius: 50%;
-    background: #09152a;
-}
-
-.avatar img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 35%;
-}
-
-/* PROFILE NAME */
-
-.name {
-    font-family: 'Orbitron', sans-serif;
-    font-size: clamp(22px, 6vw, 30px);
-    font-weight: 800;
-    letter-spacing: 2px;
-
-    text-shadow:
-        0 0 15px rgba(0, 200, 255, .4);
-}
-
-.verified {
-    color: var(--blue);
-    font-size: 18px;
-}
-
-.subtitle {
-    margin-top: 12px;
-    color: var(--light);
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 4px;
-}
-
-.description {
-    margin-top: 17px;
-    color: #c0c9d8;
-    font-size: 13px;
-    line-height: 1.9;
-}
-
-/* STATUS */
-
-.online {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-
-    margin-top: 22px;
-    padding: 9px 17px;
-
-    border: 1px solid rgba(0, 255, 160, .25);
-    border-radius: 30px;
-
-    background: rgba(0, 255, 160, .07);
-    color: #61ffb4;
-
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1px;
-
-    box-shadow: 0 0 20px rgba(0, 255, 160, .08);
-}
-
-.online-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-
-    background: #00ff9d;
-    box-shadow: 0 0 12px #00ff9d;
-
-    animation: blink 1.5s infinite;
-}
-
-@keyframes blink {
-    50% {
-        opacity: .35;
-    }
-}
-
-/* =================================
-   SOCIAL LINKS
-================================= */
-
-.section-label {
-    margin: 32px 0 17px;
-
-    color: #a5b3c6;
-
-    font-family: 'Orbitron', sans-serif;
-    font-size: 10px;
-    letter-spacing: 4px;
-}
-
-.links {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-}
-
-.link-card {
-    position: relative;
-
-    display: flex;
-    align-items: center;
-    gap: 16px;
-
-    width: 100%;
-    padding: 17px 19px;
-
-    border: 1px solid rgba(0, 200, 255, .22);
-    border-radius: 14px;
-
-    background: var(--card);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-
-    color: var(--white);
-    text-align: left;
-    text-decoration: none;
-
-    overflow: hidden;
-    transition: .3s ease;
-}
-
-/* HOVER LIGHT EFFECT */
-
-.link-card::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    transform: translateX(-110%);
-
-    background: linear-gradient(
-        100deg,
-        transparent,
-        rgba(0, 200, 255, .15),
-        transparent
-    );
-
-    transition: .6s ease;
-}
-
-.link-card:hover::before {
-    transform: translateX(110%);
-}
-
-.link-card:hover {
-    transform: translateY(-4px) scale(1.015);
-
-    border-color: var(--blue);
-
-    box-shadow:
-        0 0 18px rgba(0, 200, 255, .22),
-        0 8px 30px rgba(0, 100, 255, .15);
-}
-
-.link-icon {
-    width: 46px;
-    height: 46px;
-
-    border-radius: 11px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    flex-shrink: 0;
-
-    font-size: 23px;
-    font-weight: 700;
-}
-
-.youtube-icon {
-    color: #ff4141;
-    background: rgba(255, 40, 40, .14);
-}
-
-.discord-icon {
-    color: #8c9eff;
-    background: rgba(88, 101, 242, .17);
-}
-
-.tiktok-icon {
-    color: #fff;
-    background: rgba(255, 255, 255, .12);
-}
-
-.saweria-icon {
-    color: #ffb35c;
-    background: rgba(255, 160, 50, .14);
-}
-
-.link-text {
-    flex: 1;
-}
-
-.link-title {
-    font-size: 14px;
-    font-weight: 700;
-}
-
-.link-desc {
-    margin-top: 5px;
-    color: var(--muted);
-    font-size: 11px;
-}
-
-.arrow {
-    color: var(--blue);
-    font-size: 21px;
-    transition: .3s;
-}
-
-.link-card:hover .arrow {
-    transform: translateX(5px);
-}
-
-/* =================================
-   FOOTER
-================================= */
-
-footer {
-    margin-top: 36px;
-    padding-top: 22px;
-
-    border-top: 1px solid rgba(0, 200, 255, .16);
-}
-
-.footer-name {
-    color: var(--light);
-
-    font-family: 'Orbitron', sans-serif;
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 2px;
-}
-
-.footer-text {
-    margin-top: 8px;
-
-    color: #8494aa;
-    font-size: 10px;
-    letter-spacing: 1px;
-    line-height: 2;
-}
-
-/* =================================
-   MOBILE RESPONSIVE
-================================= */
-
-@media (max-width: 480px) {
     body {
-        padding: 32px 20px;
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      color: var(--white);
+      background: var(--dark);
+      overflow-x: hidden;
+      isolation: isolate;
     }
 
+    /* BACKGROUND VIDEO */
+    #bg-video {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -3;
+      pointer-events: none;
+    }
+
+    /* DARK OVERLAY */
+    .video-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        linear-gradient(
+          180deg,
+          rgba(3, 7, 20, 0.48),
+          rgba(3, 7, 20, 0.78)
+        );
+      pointer-events: none;
+    }
+
+    /* BACKGROUND GLOW */
+    .glow {
+      position: fixed;
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      background: rgba(0, 195, 255, 0.12);
+      filter: blur(100px);
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    .glow-one {
+      top: 5%;
+      left: -120px;
+    }
+
+    .glow-two {
+      bottom: 0;
+      right: -120px;
+    }
+
+    /* PARTICLES */
+    #particles {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .particle {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      background: var(--blue-light);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--blue);
+      opacity: 0;
+      animation: float 8s linear infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.8;
+      }
+      85% {
+        opacity: 0.5;
+      }
+      100% {
+        transform: translateY(-10vh);
+        opacity: 0;
+      }
+    }
+
+    /* MAIN CONTAINER */
     .container {
-        max-width: 390px;
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 520px;
+      min-height: 100vh;
+      margin: auto;
+      padding: 55px 22px 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
     }
 
-    .avatar-wrap {
-        width: 130px;
-        height: 130px;
+    /* PROFILE */
+    .profile {
+      text-align: center;
+      animation: fadeUp 1s ease both;
+    }
+
+    .avatar-wrapper {
+      position: relative;
+      width: 145px;
+      height: 145px;
+      margin: 0 auto 22px;
+      padding: 5px;
+      border-radius: 50%;
+      background: linear-gradient(
+        135deg,
+        #00e5ff,
+        #0066ff,
+        #8b5cf6,
+        #00e5ff
+      );
+      background-size: 300% 300%;
+      animation: borderMove 5s ease infinite;
+      box-shadow:
+        0 0 20px rgba(0, 200, 255, 0.55),
+        0 0 50px rgba(0, 100, 255, 0.2);
+    }
+
+    @keyframes borderMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #07101f;
+    }
+
+    .profile h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(23px, 6vw, 32px);
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: #fff;
+      text-shadow:
+        0 0 10px rgba(0, 200, 255, 0.8),
+        0 0 25px rgba(0, 140, 255, 0.5);
+    }
+
+    .subtitle {
+      margin-top: 9px;
+      font-size: 13px;
+      letter-spacing: 2px;
+      color: var(--blue-light);
+      text-transform: uppercase;
+    }
+
+    .description {
+      margin-top: 15px;
+      color: rgba(255,255,255,0.78);
+      font-size: 13px;
+      line-height: 1.8;
+      max-width: 360px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 17px;
+      padding: 7px 15px;
+      border: 1px solid rgba(0, 220, 255, 0.35);
+      border-radius: 30px;
+      background: rgba(0, 170, 255, 0.09);
+      color: #b5f4ff;
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      background: #00ff9d;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #00ff9d;
+    }
+
+    /* SOCIAL LINKS */
+    .links {
+      width: 100%;
+      margin-top: 38px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      animation: fadeUp 1.2s ease both;
     }
 
     .link-card {
-        padding: 15px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      width: 100%;
+      min-height: 68px;
+      padding: 13px 19px;
+      border: 1px solid rgba(0, 200, 255, 0.3);
+      border-radius: 13px;
+      background: rgba(5, 15, 35, 0.66);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: white;
+      text-decoration: none;
+      overflow: hidden;
+      transition: 0.3s ease;
     }
-}
 
-/* ACCESSIBILITY */
+    .link-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(0, 200, 255, 0.13),
+        transparent
+      );
+      transition: 0.5s;
+    }
 
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        animation-duration: .01ms !important;
+    .link-card:hover::before {
+      left: 100%;
+    }
+
+    .link-card:hover {
+      transform: translateY(-4px) scale(1.015);
+      border-color: var(--blue);
+      box-shadow:
+        0 0 15px rgba(0, 200, 255, 0.25),
+        0 0 30px rgba(0, 150, 255, 0.12);
+    }
+
+    .link-icon {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      background: rgba(0, 200, 255, 0.12);
+      border: 1px solid rgba(0, 200, 255, 0.2);
+      font-size: 21px;
+    }
+
+    .link-text {
+      flex: 1;
+    }
+
+    .link-text h3 {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .link-text p {
+      margin-top: 3px;
+      font-size: 11px;
+      color: rgba(255,255,255,0.58);
+    }
+
+    .arrow {
+      color: var(--blue-light);
+      font-size: 20px;
+      transition: 0.3s;
+    }
+
+    .link-card:hover .arrow {
+      transform: translateX(5px);
+    }
+
+    /* SECTION LABEL */
+    .section-label {
+      width: 100%;
+      margin-bottom: 2px;
+      color: var(--blue-light);
+      font-family: 'Orbitron', sans-serif;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+      width: 100%;
+      margin-top: 42px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(0, 200, 255, 0.18);
+      text-align: center;
+      animation: fadeUp 1.4s ease both;
+    }
+
+    footer p {
+      color: rgba(255,255,255,0.5);
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    footer span {
+      color: var(--blue-light);
+    }
+
+    /* ANIMATION */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* MOBILE */
+    @media (max-width: 480px) {
+      .container {
+        padding: 45px 18px 25px;
+      }
+
+      .avatar-wrapper {
+        width: 125px;
+        height: 125px;
+      }
+
+      .links {
+        margin-top: 30px;
+      }
+
+      .link-card {
+        min-height: 64px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
     }
-}
-</style>
+  </style>
 </head>
 
 <body>
 
-<!-- =================================
-     BACKGROUND VIDEO
-================================= -->
+  <!-- BACKGROUND VIDEO -->
+  <video id="bg-video" autoplay muted loop playsinline preload="auto">
+    <source src="Ciaccona_Wuthering_Waves.mp4" type="video/mp4">
+  </video>
 
-<video
-    id="bg-video"
-    autoplay
-    muted
-    loop
-    playsinline
-    preload="metadata"
-    poster="Ciaccona Wuthering Waves.mp4"
->
-    <source src="Ciaccona Wuthering Waves.mp4" type="video/mp4">
-</video>
+  <div class="video-overlay"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
 
-<div class="video-overlay"></div>
+  <!-- PARTICLES -->
+  <div id="particles"></div>
 
-<!-- PARTICLES -->
-
-<canvas id="particles"></canvas>
-<div class="grid-bg"></div>
-
-
-<!-- =================================
-     WEBSITE CONTENT
-================================= -->
-
-<main class="container">
+  <main class="container">
 
     <!-- PROFILE -->
-
     <section class="profile">
 
-        <div class="avatar-wrap">
-            <div class="avatar">
+      <div class="avatar-wrapper">
+        <img
+          class="avatar"
+          src="Riyataka_Moza.png"
+          alt="Riyataka Moza Profile"
+        >
+      </div>
 
-                <img
-                    src="Riyataka_Moza.png"
-                    alt="RIYATAKA MOZA"
-                >
+      <h1>RIYATAKA MOZA</h1>
 
-            </div>
-        </div>
+      <p class="subtitle">Streamer & Content Creator (Indonesia)</p>
 
-        <h1 class="name">
-            RIYATAKA MOZA
-            <span class="verified">✦</span>
-        </h1>
+      <p class="description">
+        Selamat datang
+        semoga kalian menikmati konten dan stream aku.
+        Terima kasih.
+      </p>
 
-        <p class="subtitle">
-            GAMING • CINEMATIC • CREATOR
-        </p>
-
-        <p class="description">
-            Welcome to my digital space.<br>
-            Follow my journey and stay connected!
-        </p>
-
-        <div class="online">
-            <span class="online-dot"></span>
-            CONNECT WITH ME
-        </div>
+      <div class="status">
+        <span class="status-dot"></span>
+        WEB
+      </div>
 
     </section>
-
 
     <!-- SOCIAL LINKS -->
-
-    <p class="section-label">
-        — MY SOCIAL LINKS —
-    </p>
-
     <section class="links">
 
-        <!-- YOUTUBE -->
+      <p class="section-label">Link Untuk Sosial Media</p>
 
-        <a
-            class="link-card"
-            href="https://youtube.com/@riyatakamoza?si=Mhxrk66zG8gjUL0R"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
+      <a
+        class="link-card"
+        href="https://youtube.com/@riyatakamoza?si=Mhxrk66zG8gjUL0R"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="link-icon">▶</div>
+        <div class="link-text">
+          <h3>YouTube</h3>
+          <p>Jangan lupa like dan subscribe untuk nonton livestream!</p>
+        </div>
+        <span class="arrow">›</span>
+      </a>
 
-            <div class="link-icon youtube-icon">
-                ▶
-            </div>
+      <a
+        class="link-card"
+        href="https://discord.gg/tu6EzNNrJ"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="link-icon">◈</div>
+        <div class="link-text">
+          <h3>Discord</h3>
+          <p>Join Riyataka Fams untuk informasi terbaru!</p>
+        </div>
+        <span class="arrow">›</span>
+      </a>
 
-            <div class="link-text">
-                <div class="link-title">
-                    YouTube
-                </div>
+      <a
+        class="link-card"
+        href="https://www.tiktok.com/@riyatakamoza"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="link-icon">♪</div>
+        <div class="link-text">
+          <h3>TikTok</h3>
+          <p>Jangan lupa follow dan selamat menikmati konten yang aku buat!</p>
+        </div>
+        <span class="arrow">›</span>
+      </a>
 
-                <div class="link-desc">
-                    Watch my videos & content
-                </div>
-            </div>
-
-            <span class="arrow">↗</span>
-
-        </a>
-
-
-        <!-- DISCORD -->
-
-        <a
-            class="link-card"
-            href="https://discord.gg/tu6EzNNrJ"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-
-            <div class="link-icon discord-icon">
-                ◈
-            </div>
-
-            <div class="link-text">
-                <div class="link-title">
-                    Discord
-                </div>
-
-                <div class="link-desc">
-                    Join Riyataka Fams community
-                </div>
-            </div>
-
-            <span class="arrow">↗</span>
-
-        </a>
-
-
-        <!-- TIKTOK -->
-
-        <a
-            class="link-card"
-            href="https://www.tiktok.com/@riyatakamoza"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-
-            <div class="link-icon tiktok-icon">
-                ♪
-            </div>
-
-            <div class="link-text">
-                <div class="link-title">
-                    TikTok
-                </div>
-
-                <div class="link-desc">
-                    Follow my TikTok content
-                </div>
-            </div>
-
-            <span class="arrow">↗</span>
-
-        </a>
-
-
-        <!-- SAWERIA -->
-
-        <a
-            class="link-card"
-            href="https://saweria.co/RiyatakaMoza"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-
-            <div class="link-icon saweria-icon">
-                ♥
-            </div>
-
-            <div class="link-text">
-                <div class="link-title">
-                    Saweria
-                </div>
-
-                <div class="link-desc">
-                    Support my content
-                </div>
-            </div>
-
-            <span class="arrow">↗</span>
-
-        </a>
+      <a
+        class="link-card"
+        href="https://saweria.co/RiyatakaMoza"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <div class="link-icon">♡</div>
+        <div class="link-text">
+          <h3>Saweria</h3>
+          <p>Bagi kalian yang ingin kirim berbagai video dan donasi bisa disini!</p>
+        </div>
+        <span class="arrow">›</span>
+      </a>
 
     </section>
 
-
     <!-- FOOTER -->
-
     <footer>
-
-        <p class="footer-name">
-            RIYATAKA MOZA
-        </p>
-
-        <p class="footer-text">
-            MADE WITH PASSION • ©
-            <span id="year"></span>
-        </p>
-
+      <p>
+        © 2026 <span>Riyataka Moza</span> · Thank you for your visit my website.
+      </p>
     </footer>
 
-</main>
+  </main>
 
+  <!-- PARTICLE SCRIPT -->
+  <script>
+    const particleContainer = document.getElementById("particles");
 
-<!-- =================================
-     JAVASCRIPT
-================================= -->
+    for (let i = 0; i < 35; i++) {
+      const particle = document.createElement("span");
+      particle.className = "particle";
 
-<script>
+      particle.style.left = Math.random() * 100 + "%";
+      particle.style.animationDelay = Math.random() * 8 + "s";
+      particle.style.animationDuration =
+        (6 + Math.random() * 8) + "s";
 
-// AUTOMATIC YEAR
+      const size = 2 + Math.random() * 3;
+      particle.style.width = size + "px";
+      particle.style.height = size + "px";
 
-document.getElementById("year").textContent =
-    new Date().getFullYear();
-
-
-// BACKGROUND VIDEO FALLBACK
-
-const video = document.getElementById("bg-video");
-
-video.addEventListener("error", () => {
-    console.warn("Background video gagal dimuat. Periksa background.mp4.");
-});
-
-
-// PARTICLE ANIMATION
-
-const canvas = document.getElementById("particles");
-const ctx = canvas.getContext("2d");
-
-let particles = [];
-let width;
-let height;
-let animationFrame;
-
-function resizeCanvas() {
-
-    const dpr = Math.min(
-        window.devicePixelRatio || 1,
-        2
-    );
-
-    width = window.innerWidth;
-    height = window.innerHeight;
-
-    canvas.width = width * dpr;
-    canvas.height = height * dpr;
-
-    ctx.setTransform(
-        dpr, 0, 0, dpr, 0, 0
-    );
-
-    createParticles();
-}
-
-
-class Particle {
-
-    constructor() {
-
-        this.x = Math.random() * width;
-        this.y = Math.random() * height;
-
-        this.size = Math.random() * 2 + .5;
-
-        this.speedY =
-            Math.random() * .45 + .1;
-
-        this.opacity =
-            Math.random() * .5 + .2;
+      particleContainer.appendChild(particle);
     }
 
-    update() {
+    // Attempt to start the background video
+    const video = document.getElementById("bg-video");
 
-        this.y -= this.speedY;
-
-        if (this.y < -5) {
-
-            this.y = height + 5;
-            this.x = Math.random() * width;
-
-        }
-    }
-
-    draw() {
-
-        ctx.beginPath();
-
-        ctx.arc(
-            this.x,
-            this.y,
-            this.size,
-            0,
-            Math.PI * 2
-        );
-
-        ctx.fillStyle =
-            `rgba(0, 200, 255, ${this.opacity})`;
-
-        ctx.shadowBlur = 12;
-        ctx.shadowColor = "#00c8ff";
-
-        ctx.fill();
-
-        ctx.shadowBlur = 0;
-    }
-}
-
-
-function createParticles() {
-
-    const count = Math.min(
-        Math.floor(width * height / 12000),
-        90
-    );
-
-    particles = [];
-
-    for (let i = 0; i < count; i++) {
-
-        particles.push(
-            new Particle()
-        );
-
-    }
-}
-
-
-function animate() {
-
-    ctx.clearRect(
-        0,
-        0,
-        width,
-        height
-    );
-
-    particles.forEach(particle => {
-
-        particle.update();
-        particle.draw();
-
+    video.play().catch(() => {
+      console.log("Browser menunggu izin untuk memutar video.");
     });
-
-    animationFrame =
-        requestAnimationFrame(animate);
-}
-
-
-// START
-
-resizeCanvas();
-animate();
-
-window.addEventListener(
-    "resize",
-    resizeCanvas
-);
-
-
-// PAUSE WHEN TAB HIDDEN
-
-document.addEventListener(
-    "visibilitychange",
-    () => {
-
-        cancelAnimationFrame(animationFrame);
-
-        if (!document.hidden) {
-            animate();
-        }
-
-    }
-);
-
-</script>
+  </script>
 
 </body>
 </html>
