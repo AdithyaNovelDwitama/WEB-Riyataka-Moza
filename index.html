@@ -1,566 +1,554 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#050812">
-  <meta name="description" content="Official social links of RIYATAKA MOZA. YouTube, Discord and Saweria.">
-  <title>RIYATAKA MOZA | Official Links</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050812">
+<meta name="description" content="Official links of RIYATAKA MOZA">
+<title>RIYATAKA MOZA | Official Links</title>
 
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    :root {
-      --bg: #050812;
-      --blue: #00c8ff;
-      --blue-light: #75e6ff;
-      --white: #f5faff;
-      --muted: #8b9bad;
-      --card: rgba(12, 24, 43, 0.72);
-    }
+<style>
+:root {
+  --bg: #050812;
+  --blue: #00c8ff;
+  --light: #75e6ff;
+  --white: #f5faff;
+  --muted: #8b9bad;
+  --card: rgba(12,24,43,.78);
+}
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    body {
-      min-height: 100vh;
-      background:
-        radial-gradient(ellipse at 50% 0%, #09254a 0%, transparent 55%),
-        var(--bg);
-      color: var(--white);
-      font-family: 'Inter', sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow-x: hidden;
-      padding: 35px 18px;
-    }
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 0%, #09254a 0%, transparent 55%),
+    var(--bg);
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+  padding: 35px 18px;
+}
 
-    /* Animated background */
-    #particles {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: -2;
-      pointer-events: none;
-    }
+#particles {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  pointer-events: none;
+}
 
-    .grid-bg {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      opacity: 0.15;
-      background-image:
-        linear-gradient(rgba(0, 200, 255, .12) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 200, 255, .12) 1px, transparent 1px);
-      background-size: 48px 48px;
-      mask-image: linear-gradient(to bottom, black, transparent 85%);
-    }
+.grid-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .15;
+  background-image:
+    linear-gradient(rgba(0,200,255,.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,200,255,.12) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
 
-    .container {
-      width: 100%;
-      max-width: 440px;
-      text-align: center;
-      animation: appear 1s ease both;
-    }
+.container {
+  width: 100%;
+  max-width: 440px;
+  text-align: center;
+  animation: appear 1s ease both;
+}
 
-    @keyframes appear {
-      from {
-        opacity: 0;
-        transform: translateY(25px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
+@keyframes appear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 
-    /* Profile */
-    .profile {
-      margin-bottom: 30px;
-    }
+/* PROFILE */
 
-    .avatar-wrap {
-      width: 112px;
-      height: 112px;
-      margin: 0 auto 23px;
-      padding: 3px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #00c8ff, #1645ff, #00f0ff);
-      box-shadow:
-        0 0 18px rgba(0, 200, 255, .55),
-        0 0 55px rgba(0, 100, 255, .25);
-      animation: pulse 3s infinite ease-in-out;
-    }
+.profile {
+  margin-bottom: 30px;
+}
 
-    @keyframes pulse {
-      50% {
-        box-shadow:
-          0 0 30px rgba(0, 200, 255, .8),
-          0 0 70px rgba(0, 100, 255, .35);
-      }
-    }
+.avatar-wrap {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 25px;
+  padding: 4px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00c8ff, #1645ff, #00f0ff);
+  box-shadow:
+    0 0 18px rgba(0,200,255,.6),
+    0 0 55px rgba(0,100,255,.3);
+  animation: pulse 3s infinite ease-in-out;
+}
 
-    .avatar {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      background: #0a162a;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-    }
+@keyframes pulse {
+  50% {
+    box-shadow:
+      0 0 30px rgba(0,200,255,.9),
+      0 0 75px rgba(0,100,255,.4);
+  }
+}
 
-    .avatar img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #0a162a;
+}
 
-    .avatar-placeholder {
-      font-family: 'Orbitron', sans-serif;
-      font-size: 31px;
-      font-weight: 800;
-      color: var(--blue-light);
-      text-shadow: 0 0 20px var(--blue);
-    }
+.avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 35%;
+}
 
-    .name {
-      font-family: 'Orbitron', sans-serif;
-      font-size: clamp(23px, 6vw, 30px);
-      font-weight: 800;
-      letter-spacing: 2px;
-      text-shadow: 0 0 20px rgba(0, 200, 255, .4);
-    }
+.name {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(22px, 6vw, 30px);
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-shadow: 0 0 20px rgba(0,200,255,.4);
+}
 
-    .verified {
-      display: inline-block;
-      color: var(--blue);
-      font-size: 17px;
-      vertical-align: middle;
-    }
+.verified {
+  color: var(--blue);
+  font-size: 17px;
+}
 
-    .subtitle {
-      margin-top: 11px;
-      color: var(--blue-light);
-      font-size: 11px;
-      letter-spacing: 4px;
-      font-weight: 600;
-    }
+.subtitle {
+  margin-top: 11px;
+  color: var(--light);
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
 
-    .description {
-      margin-top: 15px;
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.8;
-    }
+.description {
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
 
-    .online {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 19px;
-      padding: 7px 14px;
-      border: 1px solid rgba(0, 255, 160, .2);
-      border-radius: 30px;
-      background: rgba(0, 255, 160, .05);
-      color: #61ffb4;
-      font-size: 10px;
-      letter-spacing: 1px;
-    }
+.online {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 19px;
+  padding: 8px 15px;
+  border: 1px solid rgba(0,255,160,.2);
+  border-radius: 30px;
+  background: rgba(0,255,160,.05);
+  color: #61ffb4;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
 
-    .online-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #00ff9d;
-      box-shadow: 0 0 10px #00ff9d;
-    }
+.online-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #00ff9d;
+  box-shadow: 0 0 10px #00ff9d;
+}
 
-    /* Link section */
-    .section-label {
-      margin: 30px 0 15px;
-      color: var(--muted);
-      font-family: 'Orbitron', sans-serif;
-      font-size: 10px;
-      letter-spacing: 4px;
-    }
+/* SOCIAL LINKS */
 
-    .links {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
+.section-label {
+  margin: 30px 0 17px;
+  color: var(--muted);
+  font-family: 'Orbitron', sans-serif;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
 
-    .link-card {
-      position: relative;
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      width: 100%;
-      padding: 17px 19px;
-      border: 1px solid rgba(0, 200, 255, .2);
-      border-radius: 13px;
-      background: var(--card);
-      color: var(--white);
-      text-align: left;
-      text-decoration: none;
-      overflow: hidden;
-      backdrop-filter: blur(12px);
-      transition: .3s ease;
-    }
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
 
-    .link-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      transform: translateX(-110%);
-      background: linear-gradient(
-        100deg,
-        transparent,
-        rgba(0, 200, 255, .12),
-        transparent
-      );
-      transition: .6s ease;
-    }
+.link-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 17px 19px;
+  border: 1px solid rgba(0,200,255,.2);
+  border-radius: 13px;
+  background: var(--card);
+  color: var(--white);
+  text-align: left;
+  text-decoration: none;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+  transition: .3s ease;
+}
 
-    .link-card:hover::before {
-      transform: translateX(110%);
-    }
+.link-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-110%);
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(0,200,255,.13),
+    transparent
+  );
+  transition: .6s ease;
+}
 
-    .link-card:hover {
-      transform: translateY(-4px) scale(1.015);
-      border-color: var(--blue);
-      box-shadow:
-        0 0 15px rgba(0, 200, 255, .2),
-        0 8px 30px rgba(0, 100, 255, .12);
-    }
+.link-card:hover::before {
+  transform: translateX(110%);
+}
 
-    .link-icon {
-      width: 43px;
-      height: 43px;
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      font-size: 21px;
-    }
+.link-card:hover {
+  transform: translateY(-4px) scale(1.015);
+  border-color: var(--blue);
+  box-shadow:
+    0 0 15px rgba(0,200,255,.2),
+    0 8px 30px rgba(0,100,255,.12);
+}
 
-    .youtube-icon {
-      color: #ff4141;
-      background: rgba(255, 40, 40, .12);
-    }
+.link-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
 
-    .discord-icon {
-      color: #8c9eff;
-      background: rgba(88, 101, 242, .15);
-    }
+.youtube-icon {
+  color: #ff4141;
+  background: rgba(255,40,40,.13);
+}
 
-    .saweria-icon {
-      color: #ffb35c;
-      background: rgba(255, 160, 50, .12);
-    }
+.discord-icon {
+  color: #8c9eff;
+  background: rgba(88,101,242,.16);
+}
 
-    .link-text {
-      flex: 1;
-    }
+.tiktok-icon {
+  color: #ffffff;
+  background: rgba(255,255,255,.1);
+}
 
-    .link-title {
-      font-size: 14px;
-      font-weight: 700;
-    }
+.saweria-icon {
+  color: #ffb35c;
+  background: rgba(255,160,50,.13);
+}
 
-    .link-desc {
-      margin-top: 5px;
-      color: var(--muted);
-      font-size: 11px;
-    }
+.link-text {
+  flex: 1;
+}
 
-    .arrow {
-      color: var(--blue);
-      font-size: 20px;
-      transition: .3s;
-    }
+.link-title {
+  font-size: 14px;
+  font-weight: 700;
+}
 
-    .link-card:hover .arrow {
-      transform: translateX(5px);
-    }
+.link-desc {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 11px;
+}
 
-    .coming-soon {
-      opacity: .48;
-      cursor: not-allowed;
-    }
+.arrow {
+  color: var(--blue);
+  font-size: 21px;
+  transition: .3s;
+}
 
-    .coming-soon:hover {
-      transform: none;
-      border-color: rgba(0, 200, 255, .2);
-      box-shadow: none;
-    }
+.link-card:hover .arrow {
+  transform: translateX(5px);
+}
 
-    .soon-label {
-      padding: 5px 8px;
-      border-radius: 5px;
-      color: var(--blue-light);
-      background: rgba(0, 200, 255, .1);
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: 1px;
-    }
+/* FOOTER */
 
-    /* Footer */
-    footer {
-      margin-top: 35px;
-      padding-top: 20px;
-      border-top: 1px solid rgba(0, 200, 255, .12);
-    }
+footer {
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(0,200,255,.12);
+}
 
-    .footer-text {
-      color: #60748c;
-      font-size: 10px;
-      letter-spacing: 1px;
-      line-height: 2;
-    }
+.footer-name {
+  color: var(--light);
+  font-family: 'Orbitron', sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
 
-    .footer-name {
-      color: var(--blue-light);
-      font-family: 'Orbitron', sans-serif;
-      font-size: 10px;
-      letter-spacing: 2px;
-    }
+.footer-text {
+  margin-top: 7px;
+  color: #60748c;
+  font-size: 10px;
+  letter-spacing: 1px;
+  line-height: 2;
+}
 
-    /* Mobile */
-    @media (max-width: 480px) {
-      body {
-        padding: 30px 20px;
-      }
+@media(max-width:480px) {
+  body { padding: 30px 20px; }
+  .container { max-width: 390px; }
+  .link-card { padding: 15px; }
+}
 
-      .container {
-        max-width: 390px;
-      }
-
-      .link-card {
-        padding: 15px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-      }
-    }
-  </style>
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <canvas id="particles"></canvas>
-  <div class="grid-bg"></div>
+<canvas id="particles"></canvas>
+<div class="grid-bg"></div>
 
-  <main class="container">
+<main class="container">
 
-    <!-- PROFILE -->
-    <section class="profile">
+  <!-- PROFILE -->
+  <section class="profile">
 
-      <div class="avatar-wrap">
-        <div class="avatar">
-          <!-- Ganti URL ini dengan foto profil kamu -->
-          <img src="profile.png" alt="Riyataka Moza">
-        </div>
+    <div class="avatar-wrap">
+      <div class="avatar">
+        <img
+          src="profile.webp"
+          alt="RIYATAKA MOZA"
+        >
+      </div>
+    </div>
+
+    <h1 class="name">
+      RIYATAKA MOZA
+      <span class="verified">✦</span>
+    </h1>
+
+    <p class="subtitle">
+      GAMING • CINEMATIC • CREATOR
+    </p>
+
+    <p class="description">
+      Welcome to my digital space.<br>
+      Follow my journey and stay connected!
+    </p>
+
+    <div class="online">
+      <span class="online-dot"></span>
+      CONNECT WITH ME
+    </div>
+
+  </section>
+
+  <!-- SOCIAL LINKS -->
+
+  <p class="section-label">— MY SOCIAL LINKS —</p>
+
+  <section class="links">
+
+    <!-- YOUTUBE -->
+    <a
+      class="link-card"
+      href="https://youtube.com/@riyatakamoza?si=Mhxrk66zG8gjUL0R"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div class="link-icon youtube-icon">▶</div>
+
+      <div class="link-text">
+        <div class="link-title">YouTube</div>
+        <div class="link-desc">Watch my videos & content</div>
       </div>
 
-      <h1 class="name">
-        RIYATAKA MOZA
-        <span class="verified">✦</span>
-      </h1>
+      <span class="arrow">↗</span>
+    </a>
 
-      <p class="subtitle">GAMING • CINEMATIC • CREATOR</p>
+    <!-- DISCORD -->
+    <a
+      class="link-card"
+      href="https://discord.gg/tu6EzNNrJ"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div class="link-icon discord-icon">◈</div>
 
-      <p class="description">
-        Welcome to my digital space.<br>
-        Follow my journey and stay connected!
-      </p>
-
-      <div class="online">
-        <span class="online-dot"></span>
-        CONNECT WITH ME
+      <div class="link-text">
+        <div class="link-title">Discord</div>
+        <div class="link-desc">Join Riyataka Fams community</div>
       </div>
 
-    </section>
+      <span class="arrow">↗</span>
+    </a>
 
-    <!-- SOCIAL LINKS -->
-    <p class="section-label">— MY SOCIAL LINKS —</p>
+    <!-- TIKTOK -->
+    <a
+      class="link-card"
+      href="https://www.tiktok.com/@riyatakamoza"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div class="link-icon tiktok-icon">♪</div>
 
-    <section class="links">
-
-      <!-- YOUTUBE -->
-      <a
-        class="link-card"
-        href="https://youtube.com/@riyatakamoza?si=Mhxrk66zG8gjUL0R"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div class="link-icon youtube-icon">▶</div>
-
-        <div class="link-text">
-          <div class="link-title">YouTube</div>
-          <div class="link-desc">Watch my videos & content</div>
-        </div>
-
-        <span class="arrow">↗</span>
-      </a>
-
-      <!-- DISCORD -->
-      <div class="link-card coming-soon" aria-disabled="true">
-        <div class="link-icon discord-icon">◈</div>
-
-        <div class="link-text">
-          <div class="link-title">Discord</div>
-          <div class="link-desc">Join my community soon</div>
-        </div>
-
-        <span class="soon-label">SOON</span>
+      <div class="link-text">
+        <div class="link-title">TikTok</div>
+        <div class="link-desc">Follow my TikTok content</div>
       </div>
 
-      <!-- SAWERIA -->
-      <a
-        class="link-card"
-        href="https://saweria.co/RiyatakaMoza"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <div class="link-icon saweria-icon">♥</div>
+      <span class="arrow">↗</span>
+    </a>
 
-        <div class="link-text">
-          <div class="link-title">Saweria</div>
-          <div class="link-desc">Support my content</div>
-        </div>
+    <!-- SAWERIA -->
+    <a
+      class="link-card"
+      href="https://saweria.co/RiyatakaMoza"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div class="link-icon saweria-icon">♥</div>
 
-        <span class="arrow">↗</span>
-      </a>
+      <div class="link-text">
+        <div class="link-title">Saweria</div>
+        <div class="link-desc">Support my content</div>
+      </div>
 
-    </section>
+      <span class="arrow">↗</span>
+    </a>
 
-    <!-- FOOTER -->
-    <footer>
-      <p class="footer-name">RIYATAKA MOZA</p>
-      <p class="footer-text">
-        MADE WITH PASSION &nbsp;•&nbsp; ©
-        <span id="year"></span>
-      </p>
-    </footer>
+  </section>
 
-  </main>
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-name">RIYATAKA MOZA</p>
 
-  <script>
-    // Automatic year
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
+    <p class="footer-text">
+      MADE WITH PASSION • ©
+      <span id="year"></span>
+    </p>
+  </footer>
 
-    // Animated particles
-    const canvas = document.getElementById("particles");
-    const ctx = canvas.getContext("2d");
+</main>
 
-    let particles = [];
-    let width, height;
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
 
-    function resizeCanvas() {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+// PARTICLE BACKGROUND
 
-      width = window.innerWidth;
-      height = window.innerHeight;
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
 
-      canvas.width = width * dpr;
-      canvas.height = height * dpr;
+let particles = [];
+let width, height;
+let animationFrame;
 
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+function resizeCanvas() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
-      createParticles();
+  width = window.innerWidth;
+  height = window.innerHeight;
+
+  canvas.width = width * dpr;
+  canvas.height = height * dpr;
+
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+  createParticles();
+}
+
+class Particle {
+  constructor() {
+    this.x = Math.random() * width;
+    this.y = Math.random() * height;
+    this.size = Math.random() * 2 + .5;
+    this.speedY = Math.random() * .45 + .1;
+    this.opacity = Math.random() * .5 + .2;
+  }
+
+  update() {
+    this.y -= this.speedY;
+
+    if (this.y < -5) {
+      this.y = height + 5;
+      this.x = Math.random() * width;
     }
+  }
 
-    class Particle {
-      constructor() {
-        this.x = Math.random() * width;
-        this.y = Math.random() * height;
-        this.size = Math.random() * 2 + 0.5;
-        this.speedY = Math.random() * 0.45 + 0.1;
-        this.opacity = Math.random() * 0.5 + 0.2;
-      }
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
 
-      update() {
-        this.y -= this.speedY;
+    ctx.fillStyle =
+      `rgba(0,200,255,${this.opacity})`;
 
-        if (this.y < -5) {
-          this.y = height + 5;
-          this.x = Math.random() * width;
-        }
-      }
+    ctx.shadowBlur = 12;
+    ctx.shadowColor = "#00c8ff";
+    ctx.fill();
+    ctx.shadowBlur = 0;
+  }
+}
 
-      draw() {
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+function createParticles() {
+  const count = Math.min(
+    Math.floor(width * height / 12000),
+    90
+  );
 
-        ctx.fillStyle =
-          `rgba(0, 200, 255, ${this.opacity})`;
+  particles = [];
 
-        ctx.shadowBlur = 12;
-        ctx.shadowColor = "#00c8ff";
-        ctx.fill();
+  for (let i = 0; i < count; i++) {
+    particles.push(new Particle());
+  }
+}
 
-        ctx.shadowBlur = 0;
-      }
-    }
+function animate() {
+  ctx.clearRect(0, 0, width, height);
 
-    function createParticles() {
-      const count = Math.min(
-        Math.floor((width * height) / 12000),
-        90
-      );
+  particles.forEach(p => {
+    p.update();
+    p.draw();
+  });
 
-      particles = [];
+  animationFrame = requestAnimationFrame(animate);
+}
 
-      for (let i = 0; i < count; i++) {
-        particles.push(new Particle());
-      }
-    }
+resizeCanvas();
+animate();
 
-    let animationFrame;
+window.addEventListener("resize", resizeCanvas);
 
-    function animate() {
-      ctx.clearRect(0, 0, width, height);
+document.addEventListener("visibilitychange", () => {
+  cancelAnimationFrame(animationFrame);
 
-      particles.forEach(particle => {
-        particle.update();
-        particle.draw();
-      });
-
-      animationFrame = requestAnimationFrame(animate);
-    }
-
-    resizeCanvas();
+  if (!document.hidden) {
     animate();
-
-    window.addEventListener("resize", resizeCanvas);
-
-    // Pause animation when tab is hidden
-    document.addEventListener("visibilitychange", () => {
-      if (document.hidden) {
-        cancelAnimationFrame(animationFrame);
-      } else {
-        cancelAnimationFrame(animationFrame);
-        animate();
-      }
-    });
-  </script>
+  }
+});
+</script>
 
 </body>
 </html>
