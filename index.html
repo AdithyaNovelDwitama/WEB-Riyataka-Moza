@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#030817">
+  <meta name="theme-color" content="#050816">
 
-  <title>RIYATAKA MOZA | Official Links</title>
+  <title>RIYATAKA MOZA | Official</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,131 +21,105 @@
 
     :root {
       --blue: #00c8ff;
-      --blue-light: #75e7ff;
-      --dark: #030817;
+      --light-blue: #8beaff;
       --white: #ffffff;
     }
 
     html {
       min-height: 100%;
-      background: var(--dark);
+      background: #050816;
     }
 
     body {
-      position: relative;
       min-height: 100vh;
       font-family: 'Poppins', sans-serif;
       color: var(--white);
-      background: transparent;
+      background: #050816;
       overflow-x: hidden;
     }
 
-    /* =========================
-       BACKGROUND VIDEO
-    ========================= */
+    /* BACKGROUND VIDEO LAYER */
 
-    #bg-video {
+    .background {
       position: fixed;
-      top: 0;
-      left: 0;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background: #050816;
+      pointer-events: none;
+    }
+
+    .background video {
+      position: absolute;
+      inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      z-index: 0;
-      pointer-events: none;
+      object-position: center;
     }
 
-    /* VIDEO OVERLAY */
-
-    .video-overlay {
-      position: fixed;
+    .background::after {
+      content: "";
+      position: absolute;
       inset: 0;
-      z-index: 1;
       background:
         linear-gradient(
           180deg,
-          rgba(2, 7, 20, 0.48),
-          rgba(2, 7, 20, 0.72)
+          rgba(3, 7, 20, 0.48),
+          rgba(3, 7, 20, 0.72)
         );
-      pointer-events: none;
     }
 
-    /* =========================
-       BACKGROUND EFFECTS
-    ========================= */
+    /* BLUE LIGHT EFFECT */
 
-    .glow {
+    .light {
       position: fixed;
+      z-index: 1;
       width: 350px;
       height: 350px;
       border-radius: 50%;
+      background: rgba(0, 145, 255, 0.12);
       filter: blur(110px);
       pointer-events: none;
-      z-index: 2;
     }
 
-    .glow-one {
-      top: -100px;
+    .light.left {
+      top: -150px;
       left: -120px;
-      background: rgba(0, 150, 255, 0.15);
     }
 
-    .glow-two {
+    .light.right {
+      right: -150px;
       bottom: -100px;
-      right: -120px;
-      background: rgba(0, 200, 255, 0.12);
     }
 
-    /* GRID */
-
-    .grid-bg {
-      position: fixed;
-      inset: 0;
-      z-index: 2;
-      pointer-events: none;
-      opacity: 0.12;
-
-      background-image:
-        linear-gradient(
-          rgba(0, 200, 255, 0.08) 1px,
-          transparent 1px
-        ),
-        linear-gradient(
-          90deg,
-          rgba(0, 200, 255, 0.08) 1px,
-          transparent 1px
-        );
-
-      background-size: 55px 55px;
-    }
-
-    /* =========================
-       PARTICLES
-    ========================= */
+    /* PARTICLES */
 
     #particles {
       position: fixed;
       inset: 0;
-      z-index: 3;
+      z-index: 2;
       overflow: hidden;
       pointer-events: none;
     }
 
     .particle {
       position: absolute;
+      width: 3px;
+      height: 3px;
       border-radius: 50%;
-      background: #66eaff;
-      box-shadow: 0 0 10px #00c8ff;
-      animation: particleMove linear infinite;
+      background: #70eaff;
+      box-shadow: 0 0 12px #00c8ff;
+      animation: floating linear infinite;
     }
 
-    @keyframes particleMove {
+    @keyframes floating {
       0% {
-        transform: translateY(110vh);
+        transform: translateY(105vh);
         opacity: 0;
       }
 
-      15% {
+      20% {
         opacity: 0.8;
       }
 
@@ -159,63 +133,53 @@
       }
     }
 
-    /* =========================
-       MAIN CONTAINER
-    ========================= */
+    /* MAIN */
 
     .container {
       position: relative;
-      z-index: 4;
-
+      z-index: 3;
       width: 100%;
-      max-width: 560px;
+      max-width: 520px;
       min-height: 100vh;
-
-      margin: 0 auto;
-      padding: 55px 22px 30px;
-
+      margin: auto;
+      padding: 65px 22px 35px;
       display: flex;
       flex-direction: column;
       align-items: center;
     }
 
-    /* =========================
-       PROFILE
-    ========================= */
+    /* PROFILE */
 
     .profile {
       width: 100%;
       text-align: center;
-      animation: fadeUp 1s ease both;
+      animation: appear 1s ease both;
     }
 
-    .avatar-wrap {
-      position: relative;
-      width: 150px;
-      height: 150px;
-
-      margin: 0 auto 28px;
+    .avatar-border {
+      width: 155px;
+      height: 155px;
+      margin: 0 auto 27px;
       padding: 5px;
-
       border-radius: 50%;
 
       background: linear-gradient(
         135deg,
         #00e5ff,
-        #0066ff,
+        #006aff,
         #8b5cf6,
         #00e5ff
       );
 
       background-size: 300% 300%;
-      animation: borderAnimation 5s ease infinite;
+      animation: borderGlow 5s ease infinite;
 
       box-shadow:
         0 0 20px rgba(0, 200, 255, 0.5),
-        0 0 45px rgba(0, 120, 255, 0.25);
+        0 0 45px rgba(0, 110, 255, 0.25);
     }
 
-    @keyframes borderAnimation {
+    @keyframes borderGlow {
       0% {
         background-position: 0% 50%;
       }
@@ -230,199 +194,168 @@
     }
 
     .avatar {
-      display: block;
       width: 100%;
       height: 100%;
+      display: block;
       object-fit: cover;
-
+      object-position: center;
       border-radius: 50%;
       border: 4px solid #07101f;
     }
 
     .profile h1 {
       font-family: 'Orbitron', sans-serif;
-      font-size: clamp(25px, 6vw, 36px);
+      font-size: clamp(23px, 6vw, 34px);
       font-weight: 800;
       letter-spacing: 2px;
 
       text-shadow:
-        0 0 10px rgba(0, 200, 255, 0.55),
-        0 0 25px rgba(0, 140, 255, 0.3);
+        0 0 10px rgba(0, 200, 255, 0.7),
+        0 0 25px rgba(0, 140, 255, 0.4);
     }
 
-    .sparkle {
+    .star {
       display: inline-block;
       color: var(--blue);
       font-size: 22px;
-      margin-left: 5px;
-      animation: sparkle 2s ease-in-out infinite;
+      animation: starPulse 2s infinite;
     }
 
-    @keyframes sparkle {
-      0%, 100% {
-        opacity: 0.5;
-        transform: scale(0.8);
-      }
-
+    @keyframes starPulse {
       50% {
-        opacity: 1;
-        transform: scale(1.2);
+        opacity: 0.4;
+        transform: scale(0.8);
       }
     }
 
     .subtitle {
       margin-top: 12px;
-      color: var(--blue-light);
-      font-size: 12px;
+      color: var(--light-blue);
+      font-size: 11px;
       font-weight: 700;
       letter-spacing: 4px;
-      text-transform: uppercase;
     }
 
     .description {
-      max-width: 380px;
-      margin: 20px auto 0;
-
-      color: rgba(255,255,255,0.8);
+      max-width: 340px;
+      margin: 19px auto 0;
+      color: rgba(255,255,255,0.82);
       font-size: 13px;
       line-height: 1.9;
     }
 
-    /* =========================
-       STATUS
-    ========================= */
+    /* ONLINE STATUS */
 
     .status {
       display: inline-flex;
       align-items: center;
       gap: 9px;
-
-      margin-top: 25px;
+      margin-top: 24px;
       padding: 10px 20px;
 
       border: 1px solid rgba(0, 255, 180, 0.3);
-      border-radius: 40px;
+      border-radius: 30px;
 
-      background: rgba(0, 255, 180, 0.07);
-      color: #76ffd5;
+      background: rgba(0, 255, 180, 0.08);
+      color: #75ffd3;
 
       font-size: 11px;
       font-weight: 600;
       letter-spacing: 1px;
-
-      box-shadow: 0 0 15px rgba(0, 255, 180, 0.08);
     }
 
     .status-dot {
-      width: 9px;
-      height: 9px;
-
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
       background: #00ffad;
-
-      box-shadow: 0 0 12px #00ffad;
-      animation: pulse 1.5s infinite;
+      box-shadow: 0 0 10px #00ffad;
+      animation: blink 1.5s infinite;
     }
 
-    @keyframes pulse {
-      0%, 100% {
-        opacity: 1;
-        transform: scale(1);
-      }
-
+    @keyframes blink {
       50% {
-        opacity: 0.5;
-        transform: scale(0.75);
+        opacity: 0.35;
       }
     }
 
-    /* =========================
-       SOCIAL LINKS
-    ========================= */
+    /* SOCIAL LINKS */
 
     .links {
       width: 100%;
-      margin-top: 45px;
-
+      margin-top: 42px;
       display: flex;
       flex-direction: column;
       gap: 15px;
-
-      animation: fadeUp 1.2s ease both;
+      animation: appear 1.3s ease both;
     }
 
-    .section-label {
-      margin-bottom: 8px;
-
+    .section-title {
+      margin-bottom: 7px;
       text-align: center;
       font-family: 'Orbitron', sans-serif;
-
+      color: rgba(255,255,255,0.75);
       font-size: 11px;
-      color: rgba(255,255,255,0.7);
       letter-spacing: 4px;
     }
 
-    .link-card {
+    .social-card {
       position: relative;
-
       display: flex;
       align-items: center;
       gap: 16px;
 
       width: 100%;
-      min-height: 75px;
-      padding: 13px 18px;
+      min-height: 76px;
+      padding: 13px 17px;
 
-      border: 1px solid rgba(0, 200, 255, 0.2);
-      border-radius: 16px;
+      border: 1px solid rgba(0, 200, 255, 0.24);
+      border-radius: 15px;
 
-      background: rgba(5, 17, 38, 0.76);
+      background: rgba(5, 16, 37, 0.78);
 
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
 
-      text-decoration: none;
       color: white;
-
+      text-decoration: none;
       overflow: hidden;
-      transition: all 0.3s ease;
+
+      transition: 0.3s ease;
     }
 
-    .link-card::before {
+    .social-card::before {
       content: "";
-
       position: absolute;
       top: 0;
       left: -100%;
-
       width: 100%;
       height: 100%;
 
       background: linear-gradient(
         90deg,
         transparent,
-        rgba(0, 200, 255, 0.12),
+        rgba(0, 200, 255, 0.13),
         transparent
       );
 
       transition: 0.6s;
     }
 
-    .link-card:hover::before {
+    .social-card:hover::before {
       left: 100%;
     }
 
-    .link-card:hover {
+    .social-card:hover {
       transform: translateY(-4px);
-
       border-color: var(--blue);
 
       box-shadow:
-        0 0 15px rgba(0, 200, 255, 0.25),
-        0 0 35px rgba(0, 150, 255, 0.12);
+        0 0 18px rgba(0, 200, 255, 0.22),
+        0 0 35px rgba(0, 140, 255, 0.1);
     }
 
-    .link-icon {
+    .icon {
       width: 48px;
       height: 48px;
       flex-shrink: 0;
@@ -432,71 +365,63 @@
       justify-content: center;
 
       border-radius: 12px;
-      background: rgba(0, 200, 255, 0.1);
-      border: 1px solid rgba(0, 200, 255, 0.12);
-
       font-size: 23px;
     }
 
-    .youtube-icon {
-      background: rgba(255, 40, 65, 0.13);
-      color: #ff475d;
+    .youtube {
+      background: rgba(255, 40, 65, 0.14);
+      color: #ff5266;
     }
 
-    .discord-icon {
-      background: rgba(88, 101, 242, 0.15);
-      color: #9da8ff;
+    .discord {
+      background: rgba(88, 101, 242, 0.16);
+      color: #a7b0ff;
     }
 
-    .tiktok-icon {
-      background: rgba(255, 255, 255, 0.08);
+    .tiktok {
+      background: rgba(255,255,255,0.09);
       color: white;
     }
 
-    .saweria-icon {
-      background: rgba(255, 190, 50, 0.12);
+    .saweria {
+      background: rgba(255, 190, 50, 0.13);
       color: #ffc44f;
     }
 
-    .link-text {
+    .social-info {
       flex: 1;
       min-width: 0;
     }
 
-    .link-text h3 {
+    .social-info h3 {
       font-size: 14px;
       font-weight: 700;
     }
 
-    .link-text p {
+    .social-info p {
       margin-top: 4px;
-      color: rgba(255,255,255,0.58);
+      color: rgba(255,255,255,0.6);
       font-size: 11px;
     }
 
     .arrow {
       color: var(--blue);
-      font-size: 25px;
+      font-size: 23px;
       transition: 0.3s;
     }
 
-    .link-card:hover .arrow {
+    .social-card:hover .arrow {
       transform: translateX(5px);
     }
 
-    /* =========================
-       FOOTER
-    ========================= */
+    /* FOOTER */
 
     footer {
       width: 100%;
-      margin-top: 45px;
-      padding-top: 22px;
-
-      border-top: 1px solid rgba(0, 200, 255, 0.15);
-
+      margin-top: 42px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(0, 200, 255, 0.17);
       text-align: center;
-      animation: fadeUp 1.4s ease both;
     }
 
     footer p {
@@ -506,14 +431,12 @@
     }
 
     footer span {
-      color: var(--blue-light);
+      color: var(--light-blue);
     }
 
-    /* =========================
-       PAGE ANIMATION
-    ========================= */
+    /* PAGE ANIMATION */
 
-    @keyframes fadeUp {
+    @keyframes appear {
       from {
         opacity: 0;
         transform: translateY(25px);
@@ -525,18 +448,16 @@
       }
     }
 
-    /* =========================
-       MOBILE
-    ========================= */
+    /* MOBILE */
 
     @media (max-width: 480px) {
       .container {
-        padding: 45px 18px 25px;
+        padding: 48px 18px 28px;
       }
 
-      .avatar-wrap {
-        width: 125px;
-        height: 125px;
+      .avatar-border {
+        width: 130px;
+        height: 130px;
       }
 
       .profile h1 {
@@ -548,11 +469,7 @@
         letter-spacing: 3px;
       }
 
-      .links {
-        margin-top: 35px;
-      }
-
-      .link-card {
+      .social-card {
         min-height: 68px;
       }
     }
@@ -570,24 +487,22 @@
 <body>
 
   <!-- BACKGROUND VIDEO -->
-  <video
-    id="bg-video"
-    autoplay
-    muted
-    loop
-    playsinline
-    preload="auto"
-  >
-    <source src="./background.mp4" type="video/mp4">
-  </video>
+  <div class="background">
+    <video
+      id="bg-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+    >
+      <source src="background.mp4" type="video/mp4">
+    </video>
+  </div>
 
-  <!-- BACKGROUND OVERLAY -->
-  <div class="video-overlay"></div>
-
-  <!-- BACKGROUND EFFECTS -->
-  <div class="glow glow-one"></div>
-  <div class="glow glow-two"></div>
-  <div class="grid-bg"></div>
+  <!-- BACKGROUND LIGHT -->
+  <div class="light left"></div>
+  <div class="light right"></div>
 
   <!-- PARTICLES -->
   <div id="particles"></div>
@@ -595,20 +510,20 @@
   <!-- MAIN CONTENT -->
   <main class="container">
 
-    <!-- PROFILE -->
+    <!-- AVATAR AND PROFILE -->
     <section class="profile">
 
-      <div class="avatar-wrap">
+      <div class="avatar-border">
         <img
           class="avatar"
-          src="./Riyataka_Moza.png"
-          alt="RIYATAKA MOZA"
+          src="Riyataka_Moza.png"
+          alt="Riyataka Moza"
         >
       </div>
 
       <h1>
         RIYATAKA MOZA
-        <span class="sparkle">✦</span>
+        <span class="star">✦</span>
       </h1>
 
       <p class="subtitle">
@@ -627,23 +542,23 @@
 
     </section>
 
-    <!-- SOCIAL LINKS -->
+    <!-- SOCIAL MEDIA -->
     <section class="links">
 
-      <p class="section-label">
+      <p class="section-title">
         — MY SOCIAL LINKS —
       </p>
 
       <!-- YOUTUBE -->
       <a
-        class="link-card"
+        class="social-card"
         href="https://youtube.com/@riyatakamoza?si=Mhxrk66zG8gjUL0R"
         target="_blank"
         rel="noopener noreferrer"
       >
-        <div class="link-icon youtube-icon">▶</div>
+        <div class="icon youtube">▶</div>
 
-        <div class="link-text">
+        <div class="social-info">
           <h3>YouTube</h3>
           <p>Watch my videos & content</p>
         </div>
@@ -653,14 +568,14 @@
 
       <!-- DISCORD -->
       <a
-        class="link-card"
+        class="social-card"
         href="https://discord.gg/tu6EzNNrJ"
         target="_blank"
         rel="noopener noreferrer"
       >
-        <div class="link-icon discord-icon">◇</div>
+        <div class="icon discord">◇</div>
 
-        <div class="link-text">
+        <div class="social-info">
           <h3>Discord</h3>
           <p>Join Riyataka Fams community</p>
         </div>
@@ -670,14 +585,14 @@
 
       <!-- TIKTOK -->
       <a
-        class="link-card"
+        class="social-card"
         href="https://www.tiktok.com/@riyatakamoza"
         target="_blank"
         rel="noopener noreferrer"
       >
-        <div class="link-icon tiktok-icon">♪</div>
+        <div class="icon tiktok">♪</div>
 
-        <div class="link-text">
+        <div class="social-info">
           <h3>TikTok</h3>
           <p>Follow my TikTok content</p>
         </div>
@@ -687,14 +602,14 @@
 
       <!-- SAWERIA -->
       <a
-        class="link-card"
+        class="social-card"
         href="https://saweria.co/RiyatakaMoza"
         target="_blank"
         rel="noopener noreferrer"
       >
-        <div class="link-icon saweria-icon">♡</div>
+        <div class="icon saweria">♡</div>
 
-        <div class="link-text">
+        <div class="social-info">
           <h3>Saweria</h3>
           <p>Support my content</p>
         </div>
@@ -713,34 +628,26 @@
 
   </main>
 
-  <!-- JAVASCRIPT -->
   <script>
+    // PARTICLES
+    const particles = document.getElementById("particles");
 
-    // CREATE PARTICLES
-    const particleContainer =
-      document.getElementById("particles");
+    for (let i = 0; i < 35; i++) {
+      const dot = document.createElement("span");
 
-    for (let i = 0; i < 40; i++) {
-
-      const particle = document.createElement("span");
-
-      particle.className = "particle";
+      dot.className = "particle";
 
       const size = Math.random() * 3 + 2;
 
-      particle.style.width = size + "px";
-      particle.style.height = size + "px";
-
-      particle.style.left =
-        Math.random() * 100 + "%";
-
-      particle.style.animationDuration =
-        (6 + Math.random() * 10) + "s";
-
-      particle.style.animationDelay =
+      dot.style.width = size + "px";
+      dot.style.height = size + "px";
+      dot.style.left = Math.random() * 100 + "%";
+      dot.style.animationDuration =
+        (7 + Math.random() * 9) + "s";
+      dot.style.animationDelay =
         Math.random() * 10 + "s";
 
-      particleContainer.appendChild(particle);
+      particles.appendChild(dot);
     }
 
     // BACKGROUND VIDEO
@@ -748,27 +655,17 @@
 
     video.muted = true;
 
-    video.addEventListener("canplay", function() {
-      video.play().catch(function(error) {
-        console.log("Autoplay menunggu izin browser:", error);
-      });
+    video.play().catch(error => {
+      console.log("Autoplay belum berjalan:", error);
     });
 
-    video.addEventListener("error", function() {
-      console.error(
-        "Video gagal dimuat. Periksa nama dan format background.mp4."
-      );
+    video.addEventListener("error", () => {
+      console.error("Gagal memuat background.mp4");
     });
 
-    video.addEventListener("loadeddata", function() {
+    video.addEventListener("loadeddata", () => {
       console.log("Background video berhasil dimuat.");
     });
-
-    // TRY AUTOPLAY
-    video.play().catch(function(error) {
-      console.log("Autoplay belum berhasil:", error);
-    });
-
   </script>
 
 </body>
